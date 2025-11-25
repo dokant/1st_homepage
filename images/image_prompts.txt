@@ -1,0 +1,26 @@
+[Main Page]
+1. HERO_BG
+   - Description: 신뢰감을 주는 모던한 오피스 환경에서 멘토링이 진행되는 듯한 분위기의 배경.
+   - Prompt: modern minimalist office interior, blurred background, professional atmosphere, soft natural lighting, blue and white tones, high quality, 4k
+
+[Profile Page]
+1. PROFILE_MAIN
+   - Description: 전문적이고 친근한 인상의 멘토 프로필 사진.
+   - Prompt: professional portrait of a young asian business mentor, smart casual wear, confident smile, studio lighting, neutral background, high resolution
+
+2. PROFILE_OFFICE
+   - Description: 멘토가 일하는 책상 환경, 깔끔한 데스크 셋업.
+   - Prompt: clean desk setup, macbook pro, notebook, pen, cup of coffee, minimal workspace, focus on productivity, top down view or slight angle
+
+[Program Page]
+1. PROGRAM_IMAGES (OneOnOne, Resume, Interview)
+   - Description: 각 프로그램의 성격을 나타내는 오브젝트 중심의 이미지.
+   - Prompt: 
+     (OneOnOne) two people talking across a table, focus on hands and documents, consulting vibe
+     (Resume) close up of a resume document with red pen corrections, laptop screen, professional editing
+     (Interview) view from behind a candidate facing interviewers, professional setting, blurred background
+
+[Cases Page]
+1. CASE_STUDY_IMAGES
+   - Description: 성공적인 커리어 전환을 이룬 사람들의 밝은 표정.
+   - Prompt: young professional looking happy and successful, holding a laptop or documents, modern office background, bright smile, career success concept
